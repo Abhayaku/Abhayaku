@@ -1,7 +1,5 @@
 
 <div align="center">
-
-<img src="https://cdn39.picsart.com/147366079000202.png" alt="Greeting Image" width="400" />
   
   <h1>👋 Hi there, I'm Abhay Upadhyay</h1>
 
